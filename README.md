@@ -1,33 +1,35 @@
-# Student 1 Deliverables
+# Classification thématique des livres arabes (Hindawi / safahat.org)
 
-## Corpus
-- 2 themes x 25 books each
-- `corpus/theme1/` — 25 Arabic book texts
-- `corpus/theme2/` — 25 Arabic book texts
-- `corpus/labels.csv` — filename and theme label for each book
+USTHB - Master 2 HPC - NLP mini-project 2026/2027
 
-## Preprocessing
-`scripts/preprocess.py`:
-1. Arabic normalization (light)
-2. Stopword removal
-3. Tokenization
-4. Arabic Light Stemmer
+## Structure
+- `corpus/`            raw books (one .txt per book, one folder per theme) + `labels.csv`
+- `scripts/scrape.py`  automatic collection of the books (rebuilds `corpus/`)
+- `scripts/preprocess.py`  cleaning + chunking -> `corpus_clean.csv`, `corpus_chunks.csv`
+- `scripts/evaluate_count.py`  Representation 1 (Word Count) + 5 classifiers
+- `results/`           result tables, confusion matrices, OOV rates
+- `app/`               user interface (corpus browser + results)
 
-Output: `corpus_clean.csv`
+## Run
+```
+pip install -r requirements.txt
+python scripts/scrape.py
+python scripts/preprocess.py
+python scripts/evaluate_count.py
+```
 
-## Word Count Representation + Evaluation
-`scripts/evaluate_count.py`:
-- Vectorizer: `CountVectorizer(max_features=8000, min_df=2)`
-- Classifiers: SVM, DecisionTree, RandomForest, KNN, LogisticRegression
-- Evaluation: 5-fold stratified cross-validation, macro F1
+## Protocol
+Chunks of 500 words, 5-fold StratifiedGroupKFold grouped by book, vectorizer fitted
+on train folds only, GridSearchCV for tuning, seed 42.
 
-Output: `results/count_results.csv`
+## Team
+| Student | Contribution |
+|---|---|
+| 1 | ... |
+| 2 | ... |
+| 3 | ... |
+| 4 | ... |
 
-## Results
-| Classifier | F1_macro_mean | F1_macro_std |
-|---|---|---|
-| SVM | 0.8227 | 0.1633 |
-| DecisionTree | 0.6371 | 0.1332 |
-| RandomForest | 0.8937 | 0.1205 |
-| KNN | 0.7905 | 0.0725 |
-| LogisticRegression | 0.8573 | 0.1038 |
+## Sources
+- Sabri, El Beggar, Kissi (2022), Comparative study of Arabic text classification using feature vectorization methods, Procedia Computer Science 198.
+- Hindawi Foundation, https://www.safahat.org

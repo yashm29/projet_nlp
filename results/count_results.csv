@@ -1,6 +1,6 @@
-Classifier,F1_macro_mean,F1_macro_std
-SVM,0.8227,0.1633
-DecisionTree,0.6371,0.1332
-RandomForest,0.8937,0.1205
-KNN,0.7905,0.0725
-LogisticRegression,0.8573,0.1038
+model,accuracy,precision,recall,f1,train_time,accuracy_std,f1_std
+SVM,0.8506,0.85,0.8504,0.8471,9.81,0.079,0.0836
+DecisionTree,0.784,0.7829,0.7853,0.781,8.19,0.0458,0.0492
+RandomForest,0.8479,0.853,0.8501,0.8451,19.09,0.0686,0.0708
+KNN,0.8424,0.8515,0.8427,0.8398,6.42,0.0758,0.075
+LogisticRegression,0.8582,0.8574,0.8563,0.8542,6.57,0.0779,0.0832

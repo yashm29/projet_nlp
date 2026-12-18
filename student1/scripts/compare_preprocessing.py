@@ -16,7 +16,7 @@ from arabinlp import (
     remove_stopwords,
     tokenize,
 )
-from arabic_affixes import arabic_tokens, make_vocab, remove_al_and_prefix as remove_affix_vocab
+from student1.scripts.arabic_affixes import arabic_tokens, make_vocab, remove_al_and_prefix as remove_affix_vocab
 
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS_DIR = ROOT / "corpus"

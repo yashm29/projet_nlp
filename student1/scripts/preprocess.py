@@ -18,7 +18,7 @@ from pathlib import Path
 import pandas as pd
 from arabinlp import normalize_arabic, remove_stopwords
 
-from arabic_affixes import arabic_tokens, make_vocab, remove_al_and_prefix
+from student1.scripts.arabic_affixes import arabic_tokens, make_vocab, remove_al_and_prefix
 
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS_DIR = ROOT / "corpus"

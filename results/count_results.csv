@@ -1,0 +1,6 @@
+Classifier,F1_macro_mean,F1_macro_std
+SVM,0.8227,0.1633
+DecisionTree,0.6371,0.1332
+RandomForest,0.8937,0.1205
+KNN,0.7905,0.0725
+LogisticRegression,0.8573,0.1038

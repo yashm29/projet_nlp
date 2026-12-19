@@ -63,7 +63,7 @@ h1, h2, h3, p, label {
 @st.cache_resource
 def charger_modeles():
 
-    with open("modeles_character_ngrams.pkl", "rb") as fichier:
+    with open("student4/modeles_character_ngrams.pkl", "rb") as fichier:
         elements = pickle.load(fichier)
 
     return (
@@ -78,8 +78,8 @@ def charger_modeles():
 # ==========================================
 
 DOSSIERS = {
-    "psychology": os.path.join("corpus", "psychology", "txt"),
-    "science": os.path.join("corpus", "science", "txt")
+    "psychology": os.path.join("student4/corpus", "psychology", "txt"),
+    "science": os.path.join("student4/corpus", "science", "txt")
 }
 
 
@@ -137,6 +137,7 @@ def lire_livres():
 # ==========================================
 
 def normaliser_arabe(texte):
+
 
     # Supprimer les diacritiques
     texte = re.sub(

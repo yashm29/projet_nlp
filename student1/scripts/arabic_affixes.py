@@ -1,10 +1,3 @@
-"""
-Shared Arabic affix stripping (prefixes + pronoun / plural / nisba suffixes).
-Used by preprocess.py and words_comparison.py.
-
-IMPORTANT: this runs BEFORE the final normalization (ى -> ي, ...), so that a word
-ending with alef maqsura (ملتقى) is not mistaken for a word ending with yaa.
-"""
 import re
 from collections import Counter
 
@@ -14,7 +7,7 @@ MIN_LEN = 2
 STRIP_NISBA = True      # also remove the final ي / ية (اقتصادي -> اقتصاد, عالمية -> عالم)
 
 PREFIXES = ["وال", "بال", "فال", "كال", "لل", "ال"]
-PRONOUN_SUFFIXES = ["هما", "كما", "هم", "هن", "كم", "كن", "نا", "ها", "ن", "ه", "ك"]
+PRONOUN_SUFFIXES = ["هما", "كما", "هم", "هن", "كم", "كن", "نا", "ها", "ني", "ه", "ك"]
 PLURAL_SUFFIXES = ["ات", "ون", "ين", "ان", "وا"]
 NISBA_SUFFIXES = ["ية", "ي"]
 
@@ -73,6 +66,8 @@ def remove_al_and_prefix(word, vocab=None):
                 if not cands:
                     continue
                 best = max(cands, key=lambda c: vocab[c])
+                if suf == "ني" and vocab.get(w[:-1], 0) >= vocab[best]:
+                    continue  # ولكني: the stem ولكن (only ي removed) is more frequent than ولك
                 if suf in ("ه", "ك") and vocab[best] <= vocab.get(w, 0):
                     continue  # one-letter pronoun: only if the stem is more frequent
                 if suf == "ي" and len(stem) < 4:

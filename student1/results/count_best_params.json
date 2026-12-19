@@ -4,7 +4,7 @@
       "clf__C": 0.1
     },
     {
-      "clf__C": 1
+      "clf__C": 0.1
     },
     {
       "clf__C": 0.1
@@ -21,7 +21,7 @@
       "clf__max_depth": 10
     },
     {
-      "clf__max_depth": null
+      "clf__max_depth": 10
     },
     {
       "clf__max_depth": 10
@@ -35,12 +35,8 @@
   ],
   "RandomForest": [
     {
-      "clf__max_depth": null,
-      "clf__n_estimators": 200
-    },
-    {
-      "clf__max_depth": null,
-      "clf__n_estimators": 200
+      "clf__max_depth": 20,
+      "clf__n_estimators": 100
     },
     {
       "clf__max_depth": null,
@@ -48,7 +44,11 @@
     },
     {
       "clf__max_depth": 20,
-      "clf__n_estimators": 100
+      "clf__n_estimators": 200
+    },
+    {
+      "clf__max_depth": 20,
+      "clf__n_estimators": 200
     },
     {
       "clf__max_depth": 20,
@@ -74,7 +74,7 @@
   ],
   "LogisticRegression": [
     {
-      "clf__C": 1
+      "clf__C": 0.1
     },
     {
       "clf__C": 0.1

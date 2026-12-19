@@ -1,16 +1,3 @@
-"""
-Step 1 - Preprocessing.   Run from the project root:  python scripts/preprocess.py
-
-Pipeline (the ORDER matters):
-  1. pre-normalization : remove diacritics / tatweel, unify alef (keeps ى and ة)
-  2. tokenization      : Arabic words only
-  3. affix removal     : prefixes + pronoun / plural / nisba suffixes (needs the corpus vocabulary,
-                         so the whole corpus is read first)
-  4. final normalization (ى -> ي ...) with normalize_arabic
-  5. stop-word removal
-Then each book is split into chunks.
-Outputs: corpus_clean.csv (1 row / book) and corpus_chunks.csv (1 row / chunk)
-"""
 import os
 from collections import Counter
 from pathlib import Path
@@ -18,7 +5,7 @@ from pathlib import Path
 import pandas as pd
 from arabinlp import normalize_arabic, remove_stopwords
 
-from student1.scripts.arabic_affixes import arabic_tokens, make_vocab, remove_al_and_prefix
+from arabic_affixes import arabic_tokens, make_vocab, remove_al_and_prefix
 
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS_DIR = ROOT / "corpus"

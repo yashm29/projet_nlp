@@ -1,0 +1,6 @@
+Méthode,Modele,Accuracy,Precision,Recall,F1-score
+light,SVM,0.6,0.7777777777777778,0.6,0.5238095238095238
+light,KNN,0.5,0.25,0.5,0.3333333333333333
+light,Decision Tree,0.6,0.6,0.6,0.6
+light,Random Forest,0.8,0.8571428571428572,0.8,0.7916666666666667
+light,Logistic Regression,1.0,1.0,1.0,1.0

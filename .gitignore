@@ -1,0 +1,4 @@
+corpus_pretraite.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/

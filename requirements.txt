@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+gensim
+nltk
+requests
+beautifulsoup4
+lxml
+matplotlib
+seaborn
+joblib
+ipykernel

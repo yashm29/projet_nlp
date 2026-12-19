@@ -4,13 +4,13 @@
       "clf__C": 0.1
     },
     {
-      "clf__C": 1
+      "clf__C": 0.1
     },
     {
       "clf__C": 0.1
     },
     {
-      "clf__C": 1
+      "clf__C": 0.1
     },
     {
       "clf__C": 0.1
@@ -18,7 +18,7 @@
   ],
   "DecisionTree": [
     {
-      "clf__max_depth": 10
+      "clf__max_depth": null
     },
     {
       "clf__max_depth": null
@@ -30,13 +30,13 @@
       "clf__max_depth": null
     },
     {
-      "clf__max_depth": 10
+      "clf__max_depth": null
     }
   ],
   "RandomForest": [
     {
       "clf__max_depth": null,
-      "clf__n_estimators": 200
+      "clf__n_estimators": 100
     },
     {
       "clf__max_depth": null,
@@ -47,7 +47,7 @@
       "clf__n_estimators": 200
     },
     {
-      "clf__max_depth": 20,
+      "clf__max_depth": null,
       "clf__n_estimators": 100
     },
     {
@@ -57,22 +57,25 @@
   ],
   "KNN": [
     {
+      "clf__n_neighbors": 5
+    },
+    {
+      "clf__n_neighbors": 5
+    },
+    {
+      "clf__n_neighbors": 3
+    },
+    {
       "clf__n_neighbors": 9
     },
     {
-      "clf__n_neighbors": 5
-    },
-    {
-      "clf__n_neighbors": 9
-    },
-    {
-      "clf__n_neighbors": 5
-    },
-    {
-      "clf__n_neighbors": 5
+      "clf__n_neighbors": 3
     }
   ],
   "LogisticRegression": [
+    {
+      "clf__C": 0.1
+    },
     {
       "clf__C": 1
     },
@@ -80,13 +83,10 @@
       "clf__C": 0.1
     },
     {
+      "clf__C": 0.1
+    },
+    {
       "clf__C": 10
-    },
-    {
-      "clf__C": 0.1
-    },
-    {
-      "clf__C": 0.1
     }
   ]
 }

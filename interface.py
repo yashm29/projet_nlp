@@ -1,5 +1,4 @@
-# Interface globale du mini-projet NLP : quatre représentations, quatre corpus.
-# Lancer depuis le dossier du projet : python -m streamlit run interface.py
+
 
 from pathlib import Path
 from collections import Counter
@@ -503,7 +502,7 @@ def interface():
 
     st.title("📚 ClassiLivre")
     st.subheader("Classification thématique des livres arabes")
-    st.caption("تصنيف الكتب العربية ")
+    st.caption("تصنيف الكتب العربية — Bag of Words, TF-IDF, Word2Vec et Character N-grams")
     df, alertes = charger_corpus()
     resultats, erreurs = charger_resultats()
 
@@ -655,57 +654,56 @@ def interface():
                             plt.close(fig)
 
     with prediction:
-        st.header("Prédire le thème d'un nouveau livre")
-        st.info("Sélectionnez la représentation et sa paire de thèmes : les modèles existants "
-                "sont binaires, et non des classifieurs communs à huit classes.")
-        methode = st.selectbox("Méthode et thèmes", list(METHODES), index=1,
-                               format_func=lambda m: m + " — " + " / ".join(METHODES[m]))
-        sous = resultats[resultats["Méthode"] == methode]
-        if methode == "Word2Vec":
-            sous = sous[sous["Variante"] == "Skip-gram"]
-        disponibles = [n for n in CLASSIFIEURS if n in sous["Classifieur"].values]
-        disponibles = disponibles or CLASSIFIEURS
-        meilleur = (sous.sort_values("F1-score", ascending=False).iloc[0]["Classifieur"]
-                    if not sous.empty else disponibles[0])
-        index = disponibles.index(meilleur) if meilleur in disponibles else 0
-        classifieur = st.selectbox("Classifieur", disponibles, index=index, key="clf_" + methode)
-        st.caption("Le classifieur par défaut est celui ayant le meilleur F1-score dans cette représentation.")
-        if methode == "Bag of Words":
-            st.caption("Le classifieur choisi est entraîné une fois sur les passages existants, "
-                       "avec les paramètres sauvegardés les plus fréquents. Prédiction par vote des passages.")
-        if methode == "Word2Vec":
-            st.caption("Utilise les éléments exportés par le notebook Word2Vec ; les résultats sont visibles même si les modèles manquent.")
-        entree = st.radio("Type d'entrée", ["Fichier PDF / TXT / EPUB", "Texte arabe"], horizontal=True)
-        fichier = None
-        texte = ""
-        if entree == "Fichier PDF / TXT / EPUB":
-            fichier = st.file_uploader("Importer un livre", type=["pdf", "txt", "epub"])
-        else:
-            texte = st.text_area("Texte arabe à classifier", height=200)
-        if st.button("Prédire le thème", type="primary"):
-            if fichier is None and not texte.strip():
-                st.warning("Importez un livre ou saisissez un texte.")
+
+        import classification_globale as global_nlp
+
+        st.header("Classification globale - 8 categories")
+
+        methode = st.selectbox(
+            "Representation",
+            list(global_nlp.METHODES)
+        )
+
+        data = global_nlp.charger_modele(methode)
+
+        st.write("Categories reconnues :")
+        st.write(", ".join(data["classes"]))
+
+        classifieur = st.selectbox(
+            "Classifieur",
+            list(data["modeles"]),
+            index=list(data["modeles"]).index(data["meilleur"])
+        )
+
+        fichier = st.file_uploader(
+            "Importer un livre",
+            type=["pdf", "txt", "epub"]
+        )
+
+        if st.button("Predire le theme"):
+
+            if fichier is None:
+
+                st.warning("Veuillez importer un livre.")
+
             else:
+
                 try:
-                    with st.spinner("Prétraitement et classification en cours…"):
-                        if fichier is not None:
-                            texte = extraire_texte(fichier)
-                        if not re.search(r"[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF]", texte):
-                            raise ValueError("Aucun texte arabe extractible. Pour un PDF scanné, utilisez un TXT ou EPUB.")
-                        theme, tokens, oov, unite, detail = predire(texte, methode, classifieur)
-                    st.success("Thème prédit : " + nom_theme(theme))
-                    if detail:
-                        st.write(detail)
-                    a, b = st.columns(2)
-                    a.metric("Tokens retenus", len(tokens))
-                    b.metric("Taux OOV (" + unite + ")", f"{oov:.2%}")
-                    st.caption("Le taux OOV mesure les unités absentes du vocabulaire, pas la confiance du modèle.")
-                    with st.expander("Aperçu du texte prétraité"):
-                        st.text_area("Tokens", " ".join(tokens[:500]), height=180)
+
+                    texte = extraire_texte(fichier)
+
+                    theme, tokens, oov, unite = global_nlp.predire_global(
+                        texte, methode, classifieur, data
+                    )
+
+                    st.success("Theme predit : " + theme)
+
+                    st.metric("Nombre de tokens", len(tokens))
+                    st.metric("Taux OOV", f"{oov:.2%}")
+
                 except Exception as e:
-                    st.error("Prédiction impossible : " + str(e))
-                    if isinstance(e, LookupError):
-                        st.info("Installez la ressource NLTK : python -m nltk.downloader stopwords")
+
+                    st.error(str(e))
 
 
 if __name__ == "__main__":

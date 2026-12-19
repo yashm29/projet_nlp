@@ -1,0 +1,206 @@
+﻿livre,theme,source,ensemble
+أسرار_التعلق_بالعلامات_التجارية,Gestion des entreprises,student1\corpus\theme1\أسرار_التعلق_بالعلامات_التجارية.txt,train
+إغواء_العقل_الباطن,Gestion des entreprises,student1\corpus\theme1\إغواء_العقل_الباطن.txt,validation
+الإعلانات_والتصميم,Gestion des entreprises,student1\corpus\theme1\الإعلانات_والتصميم.txt,train
+الابتكار,Gestion des entreprises,student1\corpus\theme1\الابتكار.txt,validation
+الاجتماعات_القاتلة,Gestion des entreprises,student1\corpus\theme1\الاجتماعات_القاتلة.txt,validation
+التسويق,Gestion des entreprises,student1\corpus\theme1\التسويق.txt,train
+الجماهير_بين_المشاركة_والإبداع,Gestion des entreprises,student1\corpus\theme1\الجماهير_بين_المشاركة_والإبداع.txt,train
+الجمهور,Gestion des entreprises,student1\corpus\theme1\الجمهور.txt,validation
+العقل_والقلب_والشجاعة,Gestion des entreprises,student1\corpus\theme1\العقل_والقلب_والشجاعة.txt,train
+العمل_الجماعي_من_أجل_الابتكار,Gestion des entreprises,student1\corpus\theme1\العمل_الجماعي_من_أجل_الابتكار.txt,test
+القيادة,Gestion des entreprises,student1\corpus\theme1\القيادة.txt,train
+المؤسسون_في_عالم_الأعمال,Gestion des entreprises,student1\corpus\theme1\المؤسسون_في_عالم_الأعمال.txt,test
+الموظف_غير_المرئي,Gestion des entreprises,student1\corpus\theme1\الموظف_غير_المرئي.txt,train
+ثورة_في_ثقافة_الأعمال,Gestion des entreprises,student1\corpus\theme1\ثورة_في_ثقافة_الأعمال.txt,train
+حرب_العصابات_في_عالم_المؤسسات,Gestion des entreprises,student1\corpus\theme1\حرب_العصابات_في_عالم_المؤسسات.txt,train
+خطأ_في_السعر,Gestion des entreprises,student1\corpus\theme1\خطأ_في_السعر.txt,train
+ريادة_الأعمال,Gestion des entreprises,student1\corpus\theme1\ريادة_الأعمال.txt,test
+شركة_المستقبل,Gestion des entreprises,student1\corpus\theme1\شركة_المستقبل.txt,train
+صفقات_وشيكة,Gestion des entreprises,student1\corpus\theme1\صفقات_وشيكة.txt,train
+فك_الشفرة,Gestion des entreprises,student1\corpus\theme1\فك_الشفرة.txt,train
+فن_اختيار_أفضل_الموظفين,Gestion des entreprises,student1\corpus\theme1\فن_اختيار_أفضل_الموظفين.txt,train
+فيدكس__قصة_نجاح,Gestion des entreprises,student1\corpus\theme1\فيدكس__قصة_نجاح.txt,test
+لماذا_تعتمد_على_الحظ؟,Gestion des entreprises,student1\corpus\theme1\لماذا_تعتمد_على_الحظ؟.txt,train
+ماكينة_الأفكار,Gestion des entreprises,student1\corpus\theme1\ماكينة_الأفكار.txt,validation
+مَنْ_قَتَل_الإبداعَ؟,Gestion des entreprises,student1\corpus\theme1\مَنْ_قَتَل_الإبداعَ؟.txt,test
+أين_تُصنع_ملابسنا؟,Économie,student1\corpus\theme2\أين_تُصنع_ملابسنا؟.txt,train
+الاقتصاد_السلوكي,Économie,student1\corpus\theme2\الاقتصاد_السلوكي.txt,train
+الاقتصاد_السياسي,Économie,student1\corpus\theme2\الاقتصاد_السياسي.txt,train
+البنك_المركزي_في_العصور_المختلفة,Économie,student1\corpus\theme2\البنك_المركزي_في_العصور_المختلفة.txt,train
+التاريخ_يفسر_التضخم_والتقلص,Économie,student1\corpus\theme2\التاريخ_يفسر_التضخم_والتقلص.txt,validation
+التبصُّر_بالتجارة,Économie,student1\corpus\theme2\التبصُّر_بالتجارة.txt,train
+الجغرافيا_الاقتصادية_وجغرافية_الإنتاج_الحيوي,Économie,student1\corpus\theme2\الجغرافيا_الاقتصادية_وجغرافية_الإنتاج_الحيوي.txt,test
+الرأسمالية_ضد_الرأسمالية,Économie,student1\corpus\theme2\الرأسمالية_ضد_الرأسمالية.txt,train
+الرأسمالية_والحرية,Économie,student1\corpus\theme2\الرأسمالية_والحرية.txt,train
+بنوك_وباشوات,Économie,student1\corpus\theme2\بنوك_وباشوات.txt,train
+تفاعل_متسلسل,Économie,student1\corpus\theme2\تفاعل_متسلسل.txt,test
+رفقة_الغرباء,Économie,student1\corpus\theme2\رفقة_الغرباء.txt,test
+سطوة_الدولار,Économie,student1\corpus\theme2\سطوة_الدولار.txt,validation
+سلطة_النفط,Économie,student1\corpus\theme2\سلطة_النفط.txt,train
+صفقة_رابحة_طويلة_الأجل,Économie,student1\corpus\theme2\صفقة_رابحة_طويلة_الأجل.txt,train
+صناعة_سويسرية (1),Économie,student1\corpus\theme2\صناعة_سويسرية (1).txt,train
+صُنَّاع_النقود,Économie,student1\corpus\theme2\صُنَّاع_النقود.txt,train
+قوة_الاقتصاد,Économie,student1\corpus\theme2\قوة_الاقتصاد.txt,validation
+معضلة_العولمة,Économie,student1\corpus\theme2\معضلة_العولمة.txt,validation
+معيار_البيتكوين_,Économie,student1\corpus\theme2\معيار_البيتكوين_.txt,test
+مناهج_الحياة,Économie,student1\corpus\theme2\مناهج_الحياة.txt,train
+موجز_النقود_والسياسة_النقدية_,Économie,student1\corpus\theme2\موجز_النقود_والسياسة_النقدية_.txt,validation
+نقد_الاقتصاد_السياسي_(الجزء_الأول),Économie,student1\corpus\theme2\نقد_الاقتصاد_السياسي_(الجزء_الأول).txt,train
+نقد_الاقتصاد_السياسي_(الجزء_الثاني),Économie,student1\corpus\theme2\نقد_الاقتصاد_السياسي_(الجزء_الثاني).txt,train
+٣٦٥_يومًا_دون_«صنع_في_الصين»,Économie,student1\corpus\theme2\٣٦٥_يومًا_دون_«صنع_في_الصين».txt,test
+37428680,Arts,corpus\txt\arts\37428680.txt,train
+38269262,Arts,corpus\txt\arts\38269262.txt,validation
+39083514,Arts,corpus\txt\arts\39083514.txt,train
+40597508,Arts,corpus\txt\arts\40597508.txt,train
+41809424,Arts,corpus\txt\arts\41809424.txt,train
+48593053,Arts,corpus\txt\arts\48593053.txt,train
+49625294,Arts,corpus\txt\arts\49625294.txt,validation
+51351391,Arts,corpus\txt\arts\51351391.txt,test
+58052750,Arts,corpus\txt\arts\58052750.txt,train
+60525970,Arts,corpus\txt\arts\60525970.txt,train
+61302419,Arts,corpus\txt\arts\61302419.txt,test
+61916475,Arts,corpus\txt\arts\61916475.txt,train
+69630374,Arts,corpus\txt\arts\69630374.txt,train
+70358069,Arts,corpus\txt\arts\70358069.txt,validation
+73818505,Arts,corpus\txt\arts\73818505.txt,test
+75091952,Arts,corpus\txt\arts\75091952.txt,train
+79407515,Arts,corpus\txt\arts\79407515.txt,train
+79595240,Arts,corpus\txt\arts\79595240.txt,validation
+83516135,Arts,corpus\txt\arts\83516135.txt,train
+85742729,Arts,corpus\txt\arts\85742729.txt,test
+91496152,Arts,corpus\txt\arts\91496152.txt,test
+93072641,Arts,corpus\txt\arts\93072641.txt,train
+93928417,Arts,corpus\txt\arts\93928417.txt,train
+93970803,Arts,corpus\txt\arts\93970803.txt,validation
+93974151,Arts,corpus\txt\arts\93974151.txt,train
+14057418,Histoire,corpus\txt\histoire\14057418.txt,train
+25036394,Histoire,corpus\txt\histoire\25036394.txt,test
+28306407,Histoire,corpus\txt\histoire\28306407.txt,validation
+28639404,Histoire,corpus\txt\histoire\28639404.txt,validation
+30804724,Histoire,corpus\txt\histoire\30804724.txt,train
+35080715,Histoire,corpus\txt\histoire\35080715.txt,validation
+42583682,Histoire,corpus\txt\histoire\42583682.txt,train
+46369275,Histoire,corpus\txt\histoire\46369275.txt,train
+47374181,Histoire,corpus\txt\histoire\47374181.txt,test
+47593524,Histoire,corpus\txt\histoire\47593524.txt,validation
+47961624,Histoire,corpus\txt\histoire\47961624.txt,train
+49264728,Histoire,corpus\txt\histoire\49264728.txt,train
+53514171,Histoire,corpus\txt\histoire\53514171.txt,train
+59585097,Histoire,corpus\txt\histoire\59585097.txt,train
+62809702,Histoire,corpus\txt\histoire\62809702.txt,test
+64903074,Histoire,corpus\txt\histoire\64903074.txt,validation
+69290757,Histoire,corpus\txt\histoire\69290757.txt,train
+69642748,Histoire,corpus\txt\histoire\69642748.txt,train
+70468082,Histoire,corpus\txt\histoire\70468082.txt,train
+72080313,Histoire,corpus\txt\histoire\72080313.txt,test
+72869585,Histoire,corpus\txt\histoire\72869585.txt,test
+84720948,Histoire,corpus\txt\histoire\84720948.txt,train
+91719359,Histoire,corpus\txt\histoire\91719359.txt,train
+95130464,Histoire,corpus\txt\histoire\95130464.txt,train
+psychology_01_17130572,Psychologie,student4\corpus\psychology\txt\psychology_01_17130572.txt,test
+psychology_02_92808280,Psychologie,student4\corpus\psychology\txt\psychology_02_92808280.txt,train
+psychology_03_40750282,Psychologie,student4\corpus\psychology\txt\psychology_03_40750282.txt,train
+psychology_04_94950392,Psychologie,student4\corpus\psychology\txt\psychology_04_94950392.txt,train
+psychology_05_13973702,Psychologie,student4\corpus\psychology\txt\psychology_05_13973702.txt,train
+psychology_06_75082524,Psychologie,student4\corpus\psychology\txt\psychology_06_75082524.txt,validation
+psychology_07_93618375,Psychologie,student4\corpus\psychology\txt\psychology_07_93618375.txt,train
+psychology_08_29536846,Psychologie,student4\corpus\psychology\txt\psychology_08_29536846.txt,test
+psychology_09_46270384,Psychologie,student4\corpus\psychology\txt\psychology_09_46270384.txt,validation
+psychology_10_81419090,Psychologie,student4\corpus\psychology\txt\psychology_10_81419090.txt,train
+psychology_11_48252420,Psychologie,student4\corpus\psychology\txt\psychology_11_48252420.txt,test
+psychology_12_48261814,Psychologie,student4\corpus\psychology\txt\psychology_12_48261814.txt,test
+psychology_13_70318358,Psychologie,student4\corpus\psychology\txt\psychology_13_70318358.txt,train
+psychology_14_49462528,Psychologie,student4\corpus\psychology\txt\psychology_14_49462528.txt,train
+psychology_15_90507469,Psychologie,student4\corpus\psychology\txt\psychology_15_90507469.txt,train
+psychology_16_61535725,Psychologie,student4\corpus\psychology\txt\psychology_16_61535725.txt,train
+psychology_17_75246202,Psychologie,student4\corpus\psychology\txt\psychology_17_75246202.txt,train
+psychology_18_63608185,Psychologie,student4\corpus\psychology\txt\psychology_18_63608185.txt,train
+psychology_19_71724150,Psychologie,student4\corpus\psychology\txt\psychology_19_71724150.txt,validation
+psychology_20_63041695,Psychologie,student4\corpus\psychology\txt\psychology_20_63041695.txt,train
+psychology_21_25361736,Psychologie,student4\corpus\psychology\txt\psychology_21_25361736.txt,train
+psychology_22_83841857,Psychologie,student4\corpus\psychology\txt\psychology_22_83841857.txt,validation
+psychology_23_58640396,Psychologie,student4\corpus\psychology\txt\psychology_23_58640396.txt,train
+psychology_24_59039161,Psychologie,student4\corpus\psychology\txt\psychology_24_59039161.txt,test
+psychology_25_51483529,Psychologie,student4\corpus\psychology\txt\psychology_25_51483529.txt,train
+psychology_26_93917075,Psychologie,student4\corpus\psychology\txt\psychology_26_93917075.txt,validation
+science_01_96094025,Science,student4\corpus\science\txt\science_01_96094025.txt,train
+science_02_72680850,Science,student4\corpus\science\txt\science_02_72680850.txt,train
+science_03_46191474,Science,student4\corpus\science\txt\science_03_46191474.txt,test
+science_04_70949528,Science,student4\corpus\science\txt\science_04_70949528.txt,train
+science_05_49160836,Science,student4\corpus\science\txt\science_05_49160836.txt,test
+science_06_58169180,Science,student4\corpus\science\txt\science_06_58169180.txt,validation
+science_07_91702848,Science,student4\corpus\science\txt\science_07_91702848.txt,train
+science_08_50802935,Science,student4\corpus\science\txt\science_08_50802935.txt,test
+science_09_59250635,Science,student4\corpus\science\txt\science_09_59250635.txt,validation
+science_11_14842524,Science,student4\corpus\science\txt\science_11_14842524.txt,validation
+science_12_72952028,Science,student4\corpus\science\txt\science_12_72952028.txt,train
+science_13_20950904,Science,student4\corpus\science\txt\science_13_20950904.txt,test
+science_14_26413585,Science,student4\corpus\science\txt\science_14_26413585.txt,train
+science_15_90509028,Science,student4\corpus\science\txt\science_15_90509028.txt,train
+science_16_97207351,Science,student4\corpus\science\txt\science_16_97207351.txt,validation
+science_18_84290794,Science,student4\corpus\science\txt\science_18_84290794.txt,train
+science_19_57352838,Science,student4\corpus\science\txt\science_19_57352838.txt,train
+science_20_41960972,Science,student4\corpus\science\txt\science_20_41960972.txt,validation
+science_21_14759368,Science,student4\corpus\science\txt\science_21_14759368.txt,train
+science_22_97059270,Science,student4\corpus\science\txt\science_22_97059270.txt,train
+science_23_20619269,Science,student4\corpus\science\txt\science_23_20619269.txt,train
+science_24_58581514,Science,student4\corpus\science\txt\science_24_58581514.txt,train
+science_25_90693846,Science,student4\corpus\science\txt\science_25_90693846.txt,train
+science_26_94717039,Science,student4\corpus\science\txt\science_26_94717039.txt,test
+14959242,Littérature,data\raw\litterature\14959242.epub,validation
+18275307,Littérature,data\raw\litterature\18275307.epub,test
+19618179,Littérature,data\raw\litterature\19618179.epub,train
+25397371,Littérature,data\raw\litterature\25397371.epub,test
+28496285,Littérature,data\raw\litterature\28496285.epub,validation
+30807493,Littérature,data\raw\litterature\30807493.epub,train
+41862715,Littérature,data\raw\litterature\41862715.epub,train
+48592426,Littérature,data\raw\litterature\48592426.epub,train
+48608631,Littérature,data\raw\litterature\48608631.epub,train
+49205204,Littérature,data\raw\litterature\49205204.epub,test
+50742631,Littérature,data\raw\litterature\50742631.epub,train
+52615163,Littérature,data\raw\litterature\52615163.epub,test
+62581958,Littérature,data\raw\litterature\62581958.epub,train
+63527131,Littérature,data\raw\litterature\63527131.epub,train
+63970751,Littérature,data\raw\litterature\63970751.epub,train
+64839393,Littérature,data\raw\litterature\64839393.epub,train
+64841842,Littérature,data\raw\litterature\64841842.epub,train
+69525952,Littérature,data\raw\litterature\69525952.epub,test
+70840295,Littérature,data\raw\litterature\70840295.epub,train
+73163863,Littérature,data\raw\litterature\73163863.epub,train
+74742526,Littérature,data\raw\litterature\74742526.epub,validation
+80480207,Littérature,data\raw\litterature\80480207.epub,train
+84136936,Littérature,data\raw\litterature\84136936.epub,train
+84793046,Littérature,data\raw\litterature\84793046.epub,train
+93791474,Littérature,data\raw\litterature\93791474.epub,validation
+94207318,Littérature,data\raw\litterature\94207318.epub,test
+96809026,Littérature,data\raw\litterature\96809026.epub,train
+97961385,Littérature,data\raw\litterature\97961385.epub,validation
+13153615,Science-fiction,data\raw\science_fiction\13153615.epub,train
+13964931,Science-fiction,data\raw\science_fiction\13964931.epub,validation
+14705258,Science-fiction,data\raw\science_fiction\14705258.epub,train
+15070794,Science-fiction,data\raw\science_fiction\15070794.epub,validation
+15252631,Science-fiction,data\raw\science_fiction\15252631.epub,train
+16470718,Science-fiction,data\raw\science_fiction\16470718.epub,validation
+16850481,Science-fiction,data\raw\science_fiction\16850481.epub,test
+18352740,Science-fiction,data\raw\science_fiction\18352740.epub,train
+20429368,Science-fiction,data\raw\science_fiction\20429368.epub,train
+25093936,Science-fiction,data\raw\science_fiction\25093936.epub,test
+30272952,Science-fiction,data\raw\science_fiction\30272952.epub,train
+30475042,Science-fiction,data\raw\science_fiction\30475042.epub,train
+48293606,Science-fiction,data\raw\science_fiction\48293606.epub,test
+59391869,Science-fiction,data\raw\science_fiction\59391869.epub,train
+72586268,Science-fiction,data\raw\science_fiction\72586268.epub,train
+75379628,Science-fiction,data\raw\science_fiction\75379628.epub,validation
+80583686,Science-fiction,data\raw\science_fiction\80583686.epub,test
+82472790,Science-fiction,data\raw\science_fiction\82472790.epub,train
+83825904,Science-fiction,data\raw\science_fiction\83825904.epub,test
+85263961,Science-fiction,data\raw\science_fiction\85263961.epub,train
+86059471,Science-fiction,data\raw\science_fiction\86059471.epub,train
+90590479,Science-fiction,data\raw\science_fiction\90590479.epub,validation
+90695163,Science-fiction,data\raw\science_fiction\90695163.epub,train
+90975190,Science-fiction,data\raw\science_fiction\90975190.epub,train
+94750952,Science-fiction,data\raw\science_fiction\94750952.epub,train
+96416979,Science-fiction,data\raw\science_fiction\96416979.epub,train
+97240268,Science-fiction,data\raw\science_fiction\97240268.epub,train
+97413503,Science-fiction,data\raw\science_fiction\97413503.epub,validation

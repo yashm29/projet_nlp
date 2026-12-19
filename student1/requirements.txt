@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+arabinlp
+streamlit
+matplotlib
+requests
+beautifulsoup4
